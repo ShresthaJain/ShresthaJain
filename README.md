@@ -1,5 +1,6 @@
-## Hi there 👋
-
+## Hello!
+I'm a senior studying computer science at Georgia Tech with concentrations in Artifical Intelligence and Theory. 
+Most of my projects are in my edu github but I'm working on migrating what I can here!
 <!--
 **ShresthaJain/ShresthaJain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
